@@ -18,6 +18,55 @@
 
 ---
 
+### 🌐 Public Projects
+
+| Project | Stack | Highlights | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **Showing Day Planner** | Python, Supabase, Vercel | Backend API, planner workflows, and automated `tests/` | [Repo](https://github.com/GiriMalyavantham99/showing-day-planner) • [Live Demo](https://showing-day-planner-flax.vercel.app) |
+| **Leads API** | Python, Supabase, Vercel | REST API service with environment config and `tests/` suite | [Repo](https://github.com/GiriMalyavantham99/leads-api) • [Live Demo](https://leads-api-one.vercel.app) |
+| **Hand Gesture Recognition** | Python, OpenCV | Real-time computer vision gesture classification | [Repo](https://github.com/GiriMalyavantham99/Hand-Gesture-Recognition) |
+
+---
+
+### 🏗️ Production & AI Engineering Projects (Case Studies)
+> *Note: The systems below were built in production at Yalavarthi Software Solutions Pvt. Ltd. Source code is proprietary under NDA and cannot be published; architecture, design decisions, and measurable outcomes are shared below.*
+
+```mermaid
+flowchart LR
+    C[Mobile / Web Client] -->|Auth + App Check| API[FastAPI Gateway]
+    API -->|Intent / Task Routing| Q[RabbitMQ Async Queue]
+    Q --> W1[LLM / VLM & RAG Workers]
+    Q --> W2[GPU Vision & Media Workers]
+    W1 --> DB[(MongoDB)]
+    W2 --> S3[(Amazon S3)]
+    W2 -->|FCM / Webhook| C
+```
+
+- 🎨 **AI-Powered Multimodal Image & Chat Platform** *(Python, FastAPI, LLMs, Amazon S3)*
+  - Built LLM-based intent classification + rule-based routing across **9 request categories** (text chat, text-to-image, image-to-image, interior, exterior, garden, wall, floor, image enhancement).
+  - Implemented server-to-server AI orchestration routing requests to specialized generation/transformation services with **Amazon S3** asset storage.
+
+- 🤝 **AI Companion & Chat** *(Python, FastAPI, RabbitMQ, MongoDB, RAG, Firebase App Check & FCM)*
+  - Built a personalized conversational AI platform with session-aware context (interests, hobbies, personality, relationship preferences).
+  - Engineered async processing with **RabbitMQ + MongoDB** (**20% faster request handling**), automatic RabbitMQ reconnection, **Firebase App Check**, and **FCM** notifications.
+
+- 🎭 **Image & Video Face Swap** *(Python, FastAPI, RabbitMQ, MongoDB, Computer Vision, GPU Optimization)*
+  - Delivered single/couple image swaps and frame-by-frame video swaps preserving motion and audio fidelity.
+  - Reduced GPU memory consumption by **30%** and improved video throughput by **40%** via parallel frame execution and cached face-analysis data.
+
+- 🍽️ **Food Analysis System** *(Python, Vision-Language Models, GPU Optimization)*
+  - Vision-based meal detection estimating item weights and calories with structured prompting and validation to prevent hallucinated/duplicate detections.
+  - Cut GPU memory usage by **25%** and sped up inference by **30%**.
+
+- ➗ **Math Problem Solver** *(Python, Computer Vision, Mathematical Reasoning, MathJax)*
+  - Text + image math solver supporting **5 operations** (solve, simplify, differentiate, integrate, evaluate), preserving fractions, matrices, superscripts/subscripts, and returning structured MathJax solutions.
+
+- 🤖 **AutoApply AI – Autonomous Multi-Portal Job Application Agent** *(Python, Playwright, Gemini 2.5 Flash, Groq)*
+  - Automated end-to-end applications across LinkedIn Easy Apply, Naukri, and Indeed SmartApply (**100+ applications/day**).
+  - Built a **3-tier screening-answer engine** (regex rules + persistent answer cache + Gemini 2.5 Flash / Groq LLMs), persistent 2FA browser sessions, resilient DOM recovery, and CSV audit telemetry.
+
+---
+
 ### 👨‍💻 About Me
 
 Software Engineer with **1+ year of production experience** building scalable REST APIs, asynchronous AI inference pipelines, and LLM/VLM/Computer Vision applications using **Python** and **FastAPI**.
@@ -63,55 +112,6 @@ Software Engineer with **1+ year of production experience** building scalable RE
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux%2FUbuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 🌐 Public Repositories
-
-| Project | Stack | Highlights | Live / Code |
-| :--- | :--- | :--- | :--- |
-| **Showing Day Planner** | Python, Supabase, Vercel | Backend API, planner workflows, and automated `tests/` | [Repo](https://github.com/GiriMalyavantham99/showing-day-planner) • [Live Demo](https://showing-day-planner-flax.vercel.app) |
-| **Leads API** | Python, Supabase, Vercel | REST API service with environment config and `tests/` suite | [Repo](https://github.com/GiriMalyavantham99/leads-api) • [Live Demo](https://leads-api-one.vercel.app) |
-| **Hand Gesture Recognition** | Python, OpenCV | Real-time computer vision gesture classification | [Repo](https://github.com/GiriMalyavantham99/Hand-Gesture-Recognition) |
-
----
-
-### 🏗️ Production & AI Engineering Case Studies
-> *Note: The systems below were built in production at Yalavarthi Software Solutions Pvt. Ltd. Source code is proprietary under NDA and cannot be published; architecture, design decisions, and measurable outcomes are shared below.*
-
-```mermaid
-flowchart LR
-    C[Mobile / Web Client] -->|Auth + App Check| API[FastAPI Gateway]
-    API -->|Intent / Task Routing| Q[RabbitMQ Async Queue]
-    Q --> W1[LLM / VLM & RAG Workers]
-    Q --> W2[GPU Vision & Media Workers]
-    W1 --> DB[(MongoDB)]
-    W2 --> S3[(Amazon S3)]
-    W2 -->|FCM / Webhook| C
-```
-
-- 🎨 **AI-Powered Multimodal Image & Chat Platform** *(Python, FastAPI, LLMs, Amazon S3)*
-  - Built LLM-based intent classification + rule-based routing across **9 request categories** (text chat, text-to-image, image-to-image, interior, exterior, garden, wall, floor, image enhancement).
-  - Implemented server-to-server AI orchestration routing requests to specialized generation/transformation services with **Amazon S3** asset storage.
-
-- 🤝 **AI Companion & Chat** *(Python, FastAPI, RabbitMQ, MongoDB, RAG, Firebase App Check & FCM)*
-  - Built a personalized conversational AI platform with session-aware context (interests, hobbies, personality, relationship preferences).
-  - Engineered async processing with **RabbitMQ + MongoDB** (**20% faster request handling**), automatic RabbitMQ reconnection, **Firebase App Check**, and **FCM** notifications.
-
-- 🎭 **Image & Video Face Swap** *(Python, FastAPI, RabbitMQ, MongoDB, Computer Vision, GPU Optimization)*
-  - Delivered single/couple image swaps and frame-by-frame video swaps preserving motion and audio fidelity.
-  - Reduced GPU memory consumption by **30%** and improved video throughput by **40%** via parallel frame execution and cached face-analysis data.
-
-- 🍽️ **Food Analysis System** *(Python, Vision-Language Models, GPU Optimization)*
-  - Vision-based meal detection estimating item weights and calories with structured prompting and validation to prevent hallucinated/duplicate detections.
-  - Cut GPU memory usage by **25%** and sped up inference by **30%**.
-
-- ➗ **Math Problem Solver** *(Python, Computer Vision, Mathematical Reasoning, MathJax)*
-  - Text + image math solver supporting **5 operations** (solve, simplify, differentiate, integrate, evaluate), preserving fractions, matrices, superscripts/subscripts, and returning structured MathJax solutions.
-
-- 🤖 **AutoApply AI – Autonomous Multi-Portal Job Application Agent** *(Python, Playwright, Gemini 2.5 Flash, Groq)*
-  - Automated end-to-end applications across LinkedIn Easy Apply, Naukri, and Indeed SmartApply (**100+ applications/day**).
-  - Built a **3-tier screening-answer engine** (regex rules + persistent answer cache + Gemini 2.5 Flash / Groq LLMs), persistent 2FA browser sessions, resilient DOM recovery, and CSV audit telemetry.
 
 ---
 
