@@ -1,106 +1,123 @@
 <h1 align="center">Hi 👋, I'm Malyavantham Giri</h1>
-<h3 align="center">Software Engineer | Python & AI/ML 🇮🇳</h3>
+<h3 align="center">Python Backend & AI/ML Engineer | FastAPI • LLMs • GenAI • Computer Vision</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GiriMalayavantham&label=Profile%20views&color=0e75b6&style=flat" alt="GiriMalayavantham" />
+  <img src="https://komarev.com/ghpvc/?username=GiriMalyavantham99&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=flat" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-blue?style=flat" alt="Hyderabad, India" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/malyavanthamgiri/" target="_blank">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:girimalyavantham99@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
-- 💼 Software Engineer at **Yalavarthi Software Solutions Pvt. Ltd.**, building AI-powered applications and scalable REST APIs
-- 🔭 I'm currently working on: **AI-driven backend systems for computer vision, conversational AI, and LLM/VLM applications**
-- 🌱 I'm currently learning: **Diffusion Models, GPU optimization techniques, and advanced Generative AI architectures**
-- 👯 I'm looking to collaborate on: **AI/ML-powered products, computer vision pipelines, and scalable backend systems**
-- 🤝 I'm looking for help with: **Distributed systems and large-scale GPU inference optimization**
-- 💬 Ask me about: **Python, FastAPI, PyTorch, Computer Vision, LLMs/VLMs, RabbitMQ, MongoDB**
-- 📫 How to reach me: **girimalyavantham99@gmail.com**
-- ⚡ Fun fact: **I automate boring stuff and love cooking! 🍲**
+
+Software Engineer with **1+ year of production experience** building scalable REST APIs, asynchronous AI inference pipelines, and LLM/VLM/Computer Vision applications using **Python** and **FastAPI**.
+
+- 🎯 **Open to Roles:** `Python Developer` • `FastAPI Developer` • `Python Backend Developer` • `AI Engineer` • `GenAI Engineer` • `LLM Engineer` • `Machine Learning Engineer`
+- 💼 **Recent Experience:** Software Engineer at **Yalavarthi Software Solutions Pvt. Ltd.** *(Oct 2025 – Nov 2026)*
+  - Cut API latency by **30%** and GPU utilization by **25%** via inference pipeline optimization
+  - Reduced async request processing delays by **20%** using **FastAPI + RabbitMQ + MongoDB**
+  - Triaged and resolved production incidents **35% faster** end-to-end
+- 💬 **Ask me about:** Python, FastAPI, Async Queues (RabbitMQ), PyTorch, LLMs/VLMs, RAG, Computer Vision, GPU Memory Optimization, MongoDB, Docker
+- 📫 **Reach me at:** [girimalyavantham99@gmail.com](mailto:girimalyavantham99@gmail.com)
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### 🧠 Languages
+**Languages & Frameworks**
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-#### 🧰 Frameworks & Libraries
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### 🤖 AI/ML & Computer Vision
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Vision Language Models](https://img.shields.io/badge/VLMs-4B8BBE?style=for-the-badge)
+**AI/ML, GenAI & Computer Vision**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge)
+![LLMs & VLMs](https://img.shields.io/badge/LLMs%20%26%20VLMs-412991?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
 ![Diffusion Models](https://img.shields.io/badge/Diffusion%20Models-8A2BE2?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-FF6F61?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![GPU Optimization](https://img.shields.io/badge/GPU%20Optimization-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-#### 🗃️ Databases
+**Data, Messaging, Automation & Cloud**
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### 🧰 Tools & Technologies
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux%2FUbuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-### 📌 Featured Projects
+### 🌐 Public Repositories
 
-- 🤝 **AI Companion & Chat**
-  RAG-based conversational AI platform with session-aware personalization, built on an asynchronous FastAPI + RabbitMQ backend that cut response latency by 20%.
-  🛠️ **Tech Stack**: Python, FastAPI, RabbitMQ, MongoDB, Firebase App Check, RAG
-
-- ➗ **Math Problem Solver**
-  AI-powered math solver that accepts text or images and returns MathJax-formatted, step-by-step solutions for solving, simplifying, differentiating, integrating, and evaluating.
-  🛠️ **Tech Stack**: Python, Computer Vision, MathJax, HTML
-
-- 🍽️ **Food Analysis**
-  Vision-based food analysis system that identifies meal items from images and estimates weight and calories, with structured post-processing and GPU-optimized inference (25% memory reduction, 30% faster inference).
-  🛠️ **Tech Stack**: Python, Computer Vision, GPU Optimization, Firebase
-
-- 🎭 **Face Swap AI**
-  Scalable FastAPI backend for realistic face-swapping across single, couple, and multi-person images, with GPU memory management cutting consumption by 30%.
-  🛠️ **Tech Stack**: Python, FastAPI, RabbitMQ, MongoDB, Computer Vision
-
-- 🎬 **Video Face Swap**
-  Frame-by-frame face detection and replacement pipeline preserving motion and audio, optimized with parallel frame execution and caching for a 40% speed improvement.
-  🛠️ **Tech Stack**: Python, FastAPI, RabbitMQ, MongoDB, Firebase App Check
+| Project | Stack | Highlights | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **Showing Day Planner** | Python, Supabase, Vercel | Backend API, planner workflows, and automated `tests/` | [Repo](https://github.com/GiriMalyavantham99/showing-day-planner) • [Live Demo](https://showing-day-planner-flax.vercel.app) |
+| **Leads API** | Python, Supabase, Vercel | REST API service with environment config and `tests/` suite | [Repo](https://github.com/GiriMalyavantham99/leads-api) • [Live Demo](https://leads-api-one.vercel.app) |
+| **Hand Gesture Recognition** | Python, OpenCV | Real-time computer vision gesture classification | [Repo](https://github.com/GiriMalyavantham99/Hand-Gesture-Recognition) |
 
 ---
 
-### 🎓 Education
-**Bachelor of Technology (B.Tech)** — Jawaharlal Nehru Technological University, Anantapur (2020 – 2024)
+### 🏗️ Production & AI Engineering Case Studies
+> *Note: The systems below were built in production at Yalavarthi Software Solutions Pvt. Ltd. Source code is proprietary under NDA and cannot be published; architecture, design decisions, and measurable outcomes are shared below.*
 
-### 📜 Certifications
-- Full Stack Python Certification — NareshIT, Hyderabad
-- Python 101 for Data Science — IBM, Cognitive Class
-- SQL and Relational Databases — IBM, Cognitive Class
+```mermaid
+flowchart LR
+    C[Mobile / Web Client] -->|Auth + App Check| API[FastAPI Gateway]
+    API -->|Intent / Task Routing| Q[RabbitMQ Async Queue]
+    Q --> W1[LLM / VLM & RAG Workers]
+    Q --> W2[GPU Vision & Media Workers]
+    W1 --> DB[(MongoDB)]
+    W2 --> S3[(Amazon S3)]
+    W2 -->|FCM / Webhook| C
+```
+
+- 🎨 **AI-Powered Multimodal Image & Chat Platform** *(Python, FastAPI, LLMs, Amazon S3)*
+  - Built LLM-based intent classification + rule-based routing across **9 request categories** (text chat, text-to-image, image-to-image, interior, exterior, garden, wall, floor, image enhancement).
+  - Implemented server-to-server AI orchestration routing requests to specialized generation/transformation services with **Amazon S3** asset storage.
+
+- 🤝 **AI Companion & Chat** *(Python, FastAPI, RabbitMQ, MongoDB, RAG, Firebase App Check & FCM)*
+  - Built a personalized conversational AI platform with session-aware context (interests, hobbies, personality, relationship preferences).
+  - Engineered async processing with **RabbitMQ + MongoDB** (**20% faster request handling**), automatic RabbitMQ reconnection, **Firebase App Check**, and **FCM** notifications.
+
+- 🎭 **Image & Video Face Swap** *(Python, FastAPI, RabbitMQ, MongoDB, Computer Vision, GPU Optimization)*
+  - Delivered single/couple image swaps and frame-by-frame video swaps preserving motion and audio fidelity.
+  - Reduced GPU memory consumption by **30%** and improved video throughput by **40%** via parallel frame execution and cached face-analysis data.
+
+- 🍽️ **Food Analysis System** *(Python, Vision-Language Models, GPU Optimization)*
+  - Vision-based meal detection estimating item weights and calories with structured prompting and validation to prevent hallucinated/duplicate detections.
+  - Cut GPU memory usage by **25%** and sped up inference by **30%**.
+
+- ➗ **Math Problem Solver** *(Python, Computer Vision, Mathematical Reasoning, MathJax)*
+  - Text + image math solver supporting **5 operations** (solve, simplify, differentiate, integrate, evaluate), preserving fractions, matrices, superscripts/subscripts, and returning structured MathJax solutions.
+
+- 🤖 **AutoApply AI – Autonomous Multi-Portal Job Application Agent** *(Python, Playwright, Gemini 2.5 Flash, Groq)*
+  - Automated end-to-end applications across LinkedIn Easy Apply, Naukri, and Indeed SmartApply (**100+ applications/day**).
+  - Built a **3-tier screening-answer engine** (regex rules + persistent answer cache + Gemini 2.5 Flash / Groq LLMs), persistent 2FA browser sessions, resilient DOM recovery, and CSV audit telemetry.
 
 ---
 
-### 📬 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/malyavanthamgiri/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:girimalyavantham99@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### 🎓 Education & Certifications
 
----
-
-🧠 _“Code is like humor. When you have to explain it, it’s bad.”_ – Cory House
+- **Bachelor of Technology (B.Tech)** — Jawaharlal Nehru Technological University, Anantapur *(2020 – 2024)* • **CGPA: 7.43**
+- **Full Stack Python Certification** — NareshIT, Hyderabad
+- **Python 101 for Data Science** — IBM Cognitive Class *(Nov 2024)*
+- **SQL and Relational Databases** — IBM Cognitive Class *(Mar 2025)*
